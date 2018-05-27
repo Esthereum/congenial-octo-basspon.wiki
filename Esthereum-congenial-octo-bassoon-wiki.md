@@ -1,0 +1,6 @@
+Welcome to the Esthereum/congenial-octo-basspon wiki
+Gen Alpha software blockchain applications from digitized recorded property assets trading regulatory compliances
+scientific disciplines demographic shifts from auditory visual social medias to kinesthetic processes <"Hello"> Goodbye (YOLO)= (you only live once) HOMO = (fear of missing out) NOTOMO=(no tomorrow) GITMO =(give it to me or else) #digitaltransformation #brandactivism Esthereum / congenial-octo-basspon blockchain technology of trust agencies to securely act on client's best interests ensuring the quality of monetizable asset for agencies to break the financial influence tech firms have on marketing Eliminate the need for black box middlemen in terms of their inputs/outputs without any knowledge of a transformer computer engineering algorithm or the human brain's inner workings therefore agencies can efficiently deal directly with campaign execution creating engaging user experiences organized around screened audiences who are engaged in specific subjects in the real world 
+
+
+ 
